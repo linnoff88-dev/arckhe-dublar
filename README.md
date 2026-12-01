@@ -1,4 +1,4 @@
-[![arckhe-dublar — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dublar/)
+[![arckhe-dublar — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-dublar/guia/index.html)
 
 # 🎬 Dublar - Sistema de Dublagem Automática de Vídeos
 
